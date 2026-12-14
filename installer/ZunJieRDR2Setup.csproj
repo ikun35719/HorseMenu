@@ -1,0 +1,29 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <Nullable>disable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>ZunJieRDR2Setup</AssemblyName>
+    <RootNamespace>ZunJieSetup</RootNamespace>
+    <PlatformTarget>x64</PlatformTarget>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <Company>人民万岁</Company>
+    <Product>人民万岁 · RDR2 菜单安装器</Product>
+    <Version>2.4.0</Version>
+  </PropertyGroup>
+
+  <!--
+    下面这些资源不在仓库里（见 Assets/README.md）。
+    加 Exists 条件：缺文件时只跳过该项，clone 后仍能编译出安装器外壳。
+  -->
+  <ItemGroup>
+    <Resource Include="Assets\backdrop.png" Condition="Exists('Assets\backdrop.png')" />
+    <Resource Include="Assets\PeopleMenu.dll" Condition="Exists('Assets\PeopleMenu.dll')" />
+    <Resource Include="Assets\人民万岁.mp3" Condition="Exists('Assets\人民万岁.mp3')" />
+    <Resource Include="Assets\themes\*.jpg" Condition="Exists('Assets\themes')" />
+  </ItemGroup>
+
+</Project>
