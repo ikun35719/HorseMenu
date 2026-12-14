@@ -1,6 +1,6 @@
 <div align="center">
 
-# 人民万岁【RDR2】菜单
+# 人民万岁【RDR2】菜单-People's Menu for (formerly HorseMenu)
 
 **People's Menu for Red Dead Redemption 2 — 完全免费的中文辅助菜单**
 
@@ -9,7 +9,7 @@
 [![.NET](https://img.shields.io/badge/.NET-9.0-purple.svg)](https://dotnet.microsoft.com/download/dotnet/9.0)
 [![Version](https://img.shields.io/badge/Version-V2.4-orange.svg)](CHANGELOG.md)
 
-[官网](https://aka.doubaocdn.com/s/1ZVxfKLuer) · [下载](#下载) · [更新日志](CHANGELOG.md) · [问题反馈](https://github.com/你的用户名/people-menu/issues)
+[官网](https://xn--kiv066b.myweb999.cfd/) · [下载](https://1826713045.share.123pan.cn/123pan/r2uDjv-NSgAA?notoken=1) · [更新日志](CHANGELOG.md) · [问题反馈](https://qm.qq.com/q/TQmpQ8Sfei)
 
 </div>
 
@@ -54,11 +54,12 @@
 
 ## 下载
 
-| 包 | 大小 | 直链 |
+| 包 | 版本 | 直链 |
 | --- | --- | --- |
-| 轻量版（推荐） | 44,980,709 B | https://aka.doubaocdn.com/s/VufCUGVtzn |
-| 完整版（含全部素材） | 136,401,247 B | https://aka.doubaocdn.com/s/3NdaEp1PRQ |
-| 官网（功能演示 / 交互预览） | — | https://aka.doubaocdn.com/s/1ZVxfKLuer |
+| 官网 | v2.4 | https://xn--kiv066b.myweb999.cfd/ |
+| 下载 | v2.4 | https://1826713045.share.123pan.cn/123pan/r2uDjv-NSgAA?notoken=1 |
+| 官网（功能演示 / 交互预览） | — | https://xn--kiv066b.myweb999.cfd/preview/index.html|
+| 问题反馈 | v2.0 | https://qm.qq.com/q/TQmpQ8Sfei |
 
 版本 `V2.4`。校验值在 Releases 说明里；建好 Release 后上表会换成 GitHub 永久链接。
 
